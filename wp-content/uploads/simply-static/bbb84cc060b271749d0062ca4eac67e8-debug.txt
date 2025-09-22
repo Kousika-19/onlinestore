@@ -1,0 +1,263 @@
+[2025-09-19 06:42:04] [class-ss-archive-creation-job.php:119] Starting a job; no job is presently running
+[2025-09-19 06:42:04] [class-ss-archive-creation-job.php:120] Here's our task list: setup, discover_urls, fetch_urls, create_zip_archive, wrapup
+[2025-09-19 06:42:04] [class-ss-archive-creation-job.php:138] Pushing first task to queue: setup
+[2025-09-19 06:42:06] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:07] [class-ss-archive-creation-job.php:194] Current task: setup
+[2025-09-19 06:42:07] [class-ss-archive-creation-job.php:208] Performing task: setup
+[2025-09-19 06:42:07] [class-ss-task.php:44] Status message: [setup] Setting up
+[2025-09-19 06:42:07] [class-ss-setup-task.php:33] Creating archive directory: C:\xampp\htdocs\onlinestore/wp-content/uploads\simply-static\temp-files/simply-static-1-1758264124\
+[2025-09-19 06:42:07] [class-ss-setup-task.php:72] Adding origin URL to queue: http://localhost/onlinestore/
+[2025-09-19 06:42:07] [class-ss-archive-creation-job.php:233] We've found our next task: discover_urls
+[2025-09-19 06:42:07] [class-ss-archive-creation-job.php:194] Current task: discover_urls
+[2025-09-19 06:42:07] [class-ss-archive-creation-job.php:208] Performing task: discover_urls
+[2025-09-19 06:42:07] [class-ss-task.php:44] Status message: [discover_urls] Discovering URLs
+[2025-09-19 06:42:07] [class-crawlers.php:74] Found 16 crawler files
+[2025-09-19 06:42:07] [class-crawler.php:87] Processing batch of 1 URLs for Author URLs crawler
+[2025-09-19 06:42:07] [class-ss-discover-urls-task.php:56] Added 1 URLs via Author URLs Crawler
+[2025-09-19 06:42:07] [class-ss-task.php:44] Status message: [discover_urls] Added 1 URLs via Author URLs Crawler
+[2025-09-19 06:42:07] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:07] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:07] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:08] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:08] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:09] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:09] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:09] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:09] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:09] [class-ss-admin-settings.php:1055] Received request to pause static archive generation
+[2025-09-19 06:42:09] [class-ss-archive-creation-job.php:413] Status message: [pause] Export paused.
+[2025-09-19 06:42:09] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:10] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:10] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:10] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:11] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:11] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:11] [class-ss-admin-settings.php:1019] Received request to cancel static archive generation
+[2025-09-19 06:42:11] [class-ss-archive-creation-job.php:413] Status message: [cancel] Export cancelled.
+[2025-09-19 06:42:11] [class-ss-task.php:44] Status message: [cancel] Cancelling job
+[2025-09-19 06:42:11] [class-ss-wrapup-task.php:23] Deleting temporary files
+[2025-09-19 06:42:11] [class-ss-task.php:44] Status message: [wrapup] Wrapping up
+[2025-09-19 06:42:11] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:12] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:12] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:13] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:13] [class-elementor-crawler.php:138] Processing batch of 100 URLs for Elementor Assets crawler
+[2025-09-19 06:42:13] [class-elementor-crawler.php:138] Processing batch of 55 URLs for Elementor Assets crawler
+[2025-09-19 06:42:13] [class-elementor-crawler.php:126] Elementor crawler added 1855 URLs (streamed)
+[2025-09-19 06:42:13] [class-ss-discover-urls-task.php:56] Added 1855 URLs via Elementor Assets Crawler
+[2025-09-19 06:42:13] [class-ss-task.php:44] Status message: [discover_urls] Added 1855 URLs via Elementor Assets Crawler
+[2025-09-19 06:42:13] [class-crawler.php:87] Processing batch of 1 URLs for Homepage URL crawler
+[2025-09-19 06:42:13] [class-ss-discover-urls-task.php:56] Added 1 URLs via Homepage URL Crawler
+[2025-09-19 06:42:13] [class-ss-task.php:44] Status message: [discover_urls] Added 1 URLs via Homepage URL Crawler
+[2025-09-19 06:42:13] [class-ss-discover-urls-task.php:56] Added 0 URLs via Pagination URLs Crawler
+[2025-09-19 06:42:13] [class-ss-task.php:44] Status message: [discover_urls] Added 0 URLs via Pagination URLs Crawler
+[2025-09-19 06:42:14] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:14] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:14] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:15] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:15] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:16] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:16] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:16] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:17] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:17] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:18] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:18] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:19] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:20] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:20] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:21] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:21] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:22] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:22] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:23] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:23] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:24] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:24] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:25] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:26] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:26] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:26] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:27] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:27] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:28] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:29] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:29] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:30] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:30] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:30] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:31] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:31] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:32] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:32] [class-plugin-assets-crawler.php:136] Processing batch of 100 URLs for Plugin Assets crawler
+[2025-09-19 06:42:33] [class-plugin-assets-crawler.php:136] Processing batch of 69 URLs for Plugin Assets crawler
+[2025-09-19 06:42:33] [class-plugin-assets-crawler.php:125] Plugin assets crawler added 3969 URLs (streamed)
+[2025-09-19 06:42:33] [class-ss-discover-urls-task.php:56] Added 3969 URLs via Plugin Assets Crawler
+[2025-09-19 06:42:33] [class-ss-task.php:44] Status message: [discover_urls] Added 3969 URLs via Plugin Assets Crawler
+[2025-09-19 06:42:33] [class-crawler.php:87] Processing batch of 13 URLs for Post Type URLs crawler
+[2025-09-19 06:42:33] [class-ss-discover-urls-task.php:56] Added 13 URLs via Post Type URLs Crawler
+[2025-09-19 06:42:33] [class-ss-task.php:44] Status message: [discover_urls] Added 13 URLs via Post Type URLs Crawler
+[2025-09-19 06:42:35] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:36] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:37] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:38] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:39] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:40] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:40] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:40] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:40] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:40] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:41] [class-crawlers.php:74] Found 16 crawler files
+[2025-09-19 06:42:42] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:42] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:43] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:44] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:46] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:47] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:49] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:50] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:52] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:42:54] [class-crawler.php:87] Processing batch of 35 URLs for Sitemap URLs crawler
+[2025-09-19 06:42:54] [class-ss-discover-urls-task.php:56] Added 35 URLs via Sitemap URLs Crawler
+[2025-09-19 06:42:54] [class-ss-task.php:44] Status message: [discover_urls] Added 35 URLs via Sitemap URLs Crawler
+[2025-09-19 06:42:54] [class-crawler.php:87] Processing batch of 20 URLs for Taxonomy URLs crawler
+[2025-09-19 06:42:54] [class-ss-discover-urls-task.php:56] Added 20 URLs via Taxonomy URLs Crawler
+[2025-09-19 06:42:54] [class-ss-task.php:44] Status message: [discover_urls] Added 20 URLs via Taxonomy URLs Crawler
+[2025-09-19 06:42:54] [class-theme-assets-crawler.php:138] Processing batch of 100 URLs for Theme Assets crawler
+[2025-09-19 06:42:54] [class-theme-assets-crawler.php:138] Processing batch of 66 URLs for Theme Assets crawler
+[2025-09-19 06:42:55] [class-theme-assets-crawler.php:127] Theme assets crawler added 166 URLs (streamed)
+[2025-09-19 06:42:55] [class-ss-discover-urls-task.php:56] Added 166 URLs via Theme Assets Crawler
+[2025-09-19 06:42:55] [class-ss-task.php:44] Status message: [discover_urls] Added 166 URLs via Theme Assets Crawler
+[2025-09-19 06:42:55] [class-uploads-crawler.php:152] Processing batch of 46 URLs for Uploads Directory crawler
+[2025-09-19 06:42:55] [class-uploads-crawler.php:140] Uploads crawler added 46 URLs (streamed)
+[2025-09-19 06:42:55] [class-ss-discover-urls-task.php:56] Added 46 URLs via Uploads Directory Crawler
+[2025-09-19 06:42:55] [class-ss-task.php:44] Status message: [discover_urls] Added 46 URLs via Uploads Directory Crawler
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 12 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 0 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/elementor/vendor
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 235 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 230 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/elementor/assets/lib
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 233 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 88 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/jeg-elementor-kit/lib
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 11 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 0 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/simply-static/vendor
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 27 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 0 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/smart-wishlist-for-more-convert/vendor
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 38 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 0 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/smart-wishlist-for-more-convert/lib
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 80 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 0 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/woocommerce-paypal-payments/vendor
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 69 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 0 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/woocommerce-paypal-payments/lib
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:258] Processing vendor files batch 1 with 500 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 2 with 127 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 25 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/woocommerce/vendor
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 4 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 0 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/plugins/woocommerce/lib
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:267] Processing final vendor files batch 1 with 12 files
+[2025-09-19 06:42:55] [class-vendor-files-crawler.php:271] Found 8 vendor file URLs in C:\xampp\htdocs\onlinestore/wp-content/themes/woostify/assets/libs
+[2025-09-19 06:42:55] [class-crawler.php:87] Processing batch of 100 URLs for Vendor Files crawler
+[2025-09-19 06:42:55] [class-crawler.php:100] Yielding to allow other processes to run
+[2025-09-19 06:42:55] [class-crawler.php:87] Processing batch of 100 URLs for Vendor Files crawler
+[2025-09-19 06:42:55] [class-crawler.php:100] Yielding to allow other processes to run
+[2025-09-19 06:42:55] [class-crawler.php:87] Processing batch of 100 URLs for Vendor Files crawler
+[2025-09-19 06:42:56] [class-crawler.php:100] Yielding to allow other processes to run
+[2025-09-19 06:42:56] [class-crawler.php:87] Processing batch of 51 URLs for Vendor Files crawler
+[2025-09-19 06:42:56] [class-crawler.php:100] Yielding to allow other processes to run
+[2025-09-19 06:42:56] [class-ss-discover-urls-task.php:56] Added 351 URLs via Vendor Files Crawler
+[2025-09-19 06:42:56] [class-ss-task.php:44] Status message: [discover_urls] Added 351 URLs via Vendor Files Crawler
+[2025-09-19 06:42:56] [class-wp-includes-crawler.php:160] Processing batch of 1 URLs for Includes Directory crawler
+[2025-09-19 06:42:56] [class-wp-includes-crawler.php:160] Processing batch of 1 URLs for Includes Directory crawler
+[2025-09-19 06:42:56] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:56] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:57] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:57] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:58] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:58] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:58] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:59] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:59] [class-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-09-19 06:42:59] [class-wp-includes-crawler.php:160] Processing batch of 22 URLs for Includes Directory crawler
+[2025-09-19 06:42:59] [class-wp-includes-crawler.php:149] WP Includes crawler added 924 URLs (streamed)
+[2025-09-19 06:42:59] [class-ss-discover-urls-task.php:56] Added 924 URLs via Includes Directory Crawler
+[2025-09-19 06:42:59] [class-ss-task.php:44] Status message: [discover_urls] Added 924 URLs via Includes Directory Crawler
+[2025-09-19 06:42:59] [class-ss-task.php:44] Status message: [discover_urls] Added 5238 URLs via Crawler
+[2025-09-19 06:42:59] [class-ss-archive-creation-job.php:233] We've found our next task: fetch_urls
+[2025-09-19 06:43:01] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:43:42] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:43:43] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:19] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:20] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:20] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:22] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:22] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:22] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:22] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:24] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:24] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:24] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:24] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:26] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:29] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:29] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:29] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:31] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:34] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:34] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:34] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:36] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:39] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:39] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:39] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:41] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:44] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:49] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:44:56] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:45:06] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:45:07] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-19 06:45:08] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:24] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:26] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:27] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:28] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:30] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:30] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:31] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:31] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:33] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:48] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:48] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:50] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:54:50] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:55:01] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:55:06] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:55:06] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:55:06] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:55:49] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:55:50] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:55:51] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:57:49] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:57:51] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:59:50] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 04:59:51] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:01:50] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:01:52] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:03:50] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:03:52] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:05:51] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:05:53] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:07:51] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:07:53] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:09:51] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:09:53] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:11:53] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:11:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:13:53] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:13:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:15:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:15:56] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:17:54] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
+[2025-09-22 05:17:55] [class-elementor-integration.php:510] Crawlers option empty or not an array; not modifying. Elementor will be active by default logic.
